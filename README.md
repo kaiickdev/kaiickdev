@@ -1,6 +1,6 @@
 # Kaick de Oliveira Gomes
 
-`**Estudante de Análise e Desenvolvimento de Sistemas**`
+**`Estudante de Análise e Desenvolvimento de Sistemas`**
 
 Me chamo Kaick de Oliveira Gomes, tenho 21 anos e sou apaixonado por tecnologia e pelo universo da programação. Possuo formação técnica em Informática e atualmente estou cursando Análise e Desenvolvimento de Sistemas. Minha jornada na tecnologia está apenas começando, e decidi me aventurar nesse mundo com muita curiosidade, dedicação e vontade de aprender. Estou sempre em busca de novos conhecimentos, explorando ferramentas, linguagens e tecnologias, desenvolvendo projetos e buscando evoluir constantemente como profissional da área de desenvolvimento.
 
